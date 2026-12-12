@@ -1,0 +1,69 @@
+README.md
+  s_b0c70997c1c8d0::t_ef7fe3fa1d64ed 3,7-27,36
+360/index.html
+  s_b0c70997c1c8d0::t_06092b00ec1e0d 1-4585
+index.html
+  s_b0c70997c1c8d0::t_03bfaf6445646f 142-149,178
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "1.1.5",
+  "base_commit_sha": "4777b7e2653f843ba2d8ea250f8533fa62309d44",
+  "prompts": {},
+  "sessions": {
+    "s_b0c70997c1c8d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26985-01be-7320-89b2-c765ce9ac184",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "sonicrang <5936153+sonicrang@users.noreply.github.com>",
+      "custom_attributes": {
+        "tlab.session_started_at": "2026-12-12T09:10:54Z",
+        "tlab.token_usage.cache_creation_tokens": "0",
+        "tlab.token_usage.output_tokens": "141301",
+        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":1,\"state\":\"unavailable\",\"reason\":\"missing_runtime\",\"runtime\":[],\"missing\":[{\"source_key\":\"unavailable:source_limit\",\"reason\":\"source_limit\"}]}",
+        "tlab.token_usage.input_tokens": "552713",
+        "tlab.token_usage.cache_read_tokens": "47653632",
+        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":263,\"state\":\"available\",\"buckets\":[[1797066000,258618,70805,24773632,0],[1797069600,266112,62596,20852480,0],[1797073200,27983,7900,2027520,0]]}"
+      }
+    }
+  },
+  "changes": [
+    {
+      "new_path": "360/index.html",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_b0c70997c1c8d0",
+            "lines": 4585
+          }
+        ]
+      }
+    },
+    {
+      "old_path": "README.md",
+      "new_path": "README.md",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_b0c70997c1c8d0",
+            "lines": 23
+          }
+        ]
+      },
+      "deletions": {
+        "ai": [
+          {
+            "session_id": "s_b0c70997c1c8d0",
+            "lines": 3
+          }
+        ]
+      }
+    }
+  ],
+  "excluded": {
+    "additions": 9,
+    "deletions": 1
+  }
+}
