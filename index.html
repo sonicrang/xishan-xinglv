@@ -139,6 +139,14 @@ dialog p,details{font-size:13px;line-height:1.85;color:#e7edebcf}
  #sound span,.info,#guide,#motion span{display:none}
  .options{gap:4px}header{top:16px}
 }
+#versions a{display:inline-flex;align-items:center;justify-content:center;min-height:29px;color:var(--gold);font-size:13px;padding:0 13px;text-decoration:none;white-space:nowrap;border-radius:20px}
+#versions a:hover,#versions a:focus-visible{background:#fff2}
+.clean #versions a{pointer-events:none}
+#versions button,.mobileTitle{white-space:nowrap}
+@media(max-width:620px){#versions a{font-size:12px;padding:0 8px;min-height:25px}#versions button{padding:0 8px}}
+@media(max-width:420px){.options>button{min-width:29px}.options{gap:2px}#versions a,#versions button{padding:0 6px}.mobileTitle{font-size:19px}}
+@media(max-width:380px){header{left:8px;right:8px}.mobileTitle{font-size:17px}#versions a,#versions button{padding:0 5px}.options>button{min-width:27px}}
+@media(max-width:345px){.mobileTitle{font-size:15px}.options{gap:0}#versions a,#versions button{padding:0 4px}}
 </style>
 </head>
 <body>
@@ -167,7 +175,7 @@ dialog p,details{font-size:13px;line-height:1.85;color:#e7edebcf}
   <header>
     <button id="about" title="作品与操作说明"><svg viewBox="0 0 62 32" class="mark"><g stroke="currentColor" fill="none" stroke-width="1.2"><path d="M1 26 13 19 17 20 30 3.5 36 10 38 9 50 22 54 21 61 26M9 26 23 19 30 3.5M22 26 33 14 37 17 42 14 56 26M30 26l7-6 4 2 3-2 6 6M15 29h33"/></g><circle cx="11.5" cy="9.5" r="3.8" stroke="none" fill="currentColor"/></svg><span>山水入境</span><b class="mobileTitle" lang="zh-Hant">谿山行旅圖</b><svg class="info"><use href="#more"/></svg></button>
     <div class="options">
-      <div id="versions"><button id="live" aria-pressed="true">实景</button><button id="paper" aria-pressed="false">原作</button></div>
+      <div id="versions"><button id="live" aria-pressed="true">实景</button><button id="paper" aria-pressed="false">原作</button><a href="./360/" aria-label="打开 360° 全景" title="打开 360° 全景">360°</a></div>
       <button id="birds" aria-label="飞鸟" title="飞鸟（演绎）" aria-pressed="true"><svg><use href="#fly"/></svg></button>
       <button id="sound" aria-label="关闭环境音" title="关闭环境音" aria-pressed="true"><svg><use href="#vol"/></svg><span>环境音</span></button>
       <button id="hideUI" title="隐藏界面 · 点击画面恢复" aria-label="隐藏界面"><svg><use href="#eye"/></svg></button>
