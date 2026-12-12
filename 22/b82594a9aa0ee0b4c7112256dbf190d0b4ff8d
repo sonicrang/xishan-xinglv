@@ -19,11 +19,11 @@ index.html
       "custom_attributes": {
         "tlab.session_started_at": "2026-12-12T09:10:54Z",
         "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":1,\"state\":\"unavailable\",\"reason\":\"missing_runtime\",\"runtime\":[],\"missing\":[{\"source_key\":\"unavailable:source_limit\",\"reason\":\"source_limit\"}]}",
-        "tlab.token_usage.output_tokens": "69896",
-        "tlab.token_usage.input_tokens": "253763",
+        "tlab.token_usage.cache_read_tokens": "24050688",
+        "tlab.token_usage.input_tokens": "255942",
+        "tlab.token_usage.output_tokens": "69983",
         "tlab.token_usage.cache_creation_tokens": "0",
-        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":70,\"state\":\"available\",\"buckets\":[[1797066000,253763,69896,23812608,0]]}",
-        "tlab.token_usage.cache_read_tokens": "23812608"
+        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":71,\"state\":\"available\",\"buckets\":[[1797066000,255942,69983,24050688,0]]}"
       }
     }
   },
