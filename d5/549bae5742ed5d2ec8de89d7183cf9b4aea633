@@ -17,13 +17,13 @@ index.html
       },
       "human_author": "sonicrang <5936153+sonicrang@users.noreply.github.com>",
       "custom_attributes": {
+        "tlab.token_usage.input_tokens": "295514",
         "tlab.session_started_at": "2026-12-12T09:10:54Z",
-        "tlab.token_usage.cache_read_tokens": "24958208",
-        "tlab.token_usage.output_tokens": "71231",
+        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":81,\"state\":\"available\",\"buckets\":[[1797066000,258618,70805,24773632,0],[1797069600,36896,636,229120,0]]}",
         "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":1,\"state\":\"unavailable\",\"reason\":\"missing_runtime\",\"runtime\":[],\"missing\":[{\"source_key\":\"unavailable:source_limit\",\"reason\":\"source_limit\"}]}",
-        "tlab.token_usage.input_tokens": "291401",
-        "tlab.token_usage.cache_creation_tokens": "0",
-        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":80,\"state\":\"available\",\"buckets\":[[1797066000,258618,70805,24773632,0],[1797069600,32783,426,184576,0]]}"
+        "tlab.token_usage.cache_read_tokens": "25002752",
+        "tlab.token_usage.output_tokens": "71441",
+        "tlab.token_usage.cache_creation_tokens": "0"
       }
     }
   },
