@@ -1,0 +1,47 @@
+README.md
+  s_b0c70997c1c8d0::t_57b1e360dc4599 1-91
+index.html
+  s_b0c70997c1c8d0::t_2095f3f067627a 1-4727
+---
+{
+  "schema_version": "authorship/3.1.0",
+  "tlab_version": "1.1.5",
+  "base_commit_sha": "22b82594a9aa0ee0b4c7112256dbf190d0b4ff8d",
+  "prompts": {},
+  "sessions": {
+    "s_b0c70997c1c8d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26985-01be-7320-89b2-c765ce9ac184",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "sonicrang <5936153+sonicrang@users.noreply.github.com>",
+      "custom_attributes": {
+        "tlab.token_usage_hourly": "{\"schema_version\":1,\"revision\":1,\"state\":\"available\",\"buckets\":[[1797066000,182226,50852,10422144,0]]}",
+        "tlab.token_usage.input_tokens": "182226",
+        "tlab.session_started_at": "2026-12-12T09:10:54Z",
+        "tlab.token_usage.cache_creation_tokens": "0",
+        "tlab.token_usage.cache_read_tokens": "10422144",
+        "tlab.token_usage.output_tokens": "50852",
+        "tlab.agent_runtime": "{\"schema_version\":1,\"revision\":1,\"state\":\"unavailable\",\"reason\":\"missing_runtime\",\"runtime\":[],\"missing\":[{\"source_key\":\"unavailable:source_limit\",\"reason\":\"source_limit\"}]}"
+      }
+    }
+  },
+  "changes": [
+    {
+      "new_path": "README.md",
+      "additions": {
+        "ai": [
+          {
+            "session_id": "s_b0c70997c1c8d0",
+            "lines": 91
+          }
+        ]
+      }
+    }
+  ],
+  "excluded": {
+    "additions": 4727,
+    "deletions": 0
+  }
+}
